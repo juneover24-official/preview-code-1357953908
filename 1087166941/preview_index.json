@@ -1,0 +1,31 @@
+{
+  "qq_number": "1357953908",
+  "group_number": "1087166941",
+  "updated_at": "2026-04-22T16:19:31.817704",
+  "skins": [
+    {
+      "name": "玺の春枝欲",
+      "file": "玺の春枝欲闷彩底.bds",
+      "thumb": "玺の春枝欲闷彩底.bds_py_26_light_thumb.png",
+      "full": "玺の春枝欲闷彩底.bds_py_26_light.png"
+    },
+    {
+      "name": "玺の春枝欲",
+      "file": "玺の春枝欲彩底.bds",
+      "thumb": "玺の春枝欲彩底.bds_py_26_light_thumb.png",
+      "full": "玺の春枝欲彩底.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の春枝欲闷.bdi",
+      "thumb": "玺の春枝欲闷.bdi_py_26_light_thumb.png",
+      "full": "玺の春枝欲闷.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の春枝欲.bdi",
+      "thumb": "玺の春枝欲.bdi_py_26_light_thumb.png",
+      "full": "玺の春枝欲.bdi_py_26_light.png"
+    }
+  ]
+}
