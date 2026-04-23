@@ -1,44 +1,8 @@
 {
   "qq_number": "1357953908",
   "group_number": "924882714",
-  "updated_at": "2026-04-22T16:19:15.107609",
+  "updated_at": "2026-04-23T15:52:35.676407",
   "skins": [
-    {
-      "name": "乐妍贴纸底包1",
-      "file": "玺の少女与珍珠匣.bds",
-      "thumb": "玺の少女与珍珠匣.bds_py_26_light_thumb.png",
-      "full": "玺の少女与珍珠匣.bds_py_26_light.png"
-    },
-    {
-      "name": "乐妍贴纸底包1",
-      "file": "玺の凛冬将至彩底.bds",
-      "thumb": "玺の凛冬将至彩底.bds_py_26_light_thumb.png",
-      "full": "玺の凛冬将至彩底.bds_py_26_light.png"
-    },
-    {
-      "name": "乐妍贴纸底包1",
-      "file": "玺の牙牙天使彩底.bds",
-      "thumb": "玺の牙牙天使彩底.bds_py_26_light_thumb.png",
-      "full": "玺の牙牙天使彩底.bds_py_26_light.png"
-    },
-    {
-      "name": "乐妍贴纸底包1",
-      "file": "玺の禾禾牧场.bds",
-      "thumb": "玺の禾禾牧场.bds_py_26_light_thumb.png",
-      "full": "玺の禾禾牧场.bds_py_26_light.png"
-    },
-    {
-      "name": "乐妍贴纸底包1",
-      "file": "玺の甜莓雾彩底.bds",
-      "thumb": "玺の甜莓雾彩底.bds_py_26_light_thumb.png",
-      "full": "玺の甜莓雾彩底.bds_py_26_light.png"
-    },
-    {
-      "name": "乐妍贴纸底包1",
-      "file": "玺の樱蓝番.bds",
-      "thumb": "玺の樱蓝番.bds_py_26_light_thumb.png",
-      "full": "玺の樱蓝番.bds_py_26_light.png"
-    },
     {
       "name": "乐妍贴纸底包1",
       "file": "玺の少女与珍珠匣.bdi",
@@ -74,6 +38,42 @@
       "file": "玺の甜莓雾.bdi",
       "thumb": "玺の甜莓雾.bdi_py_26_light_thumb.png",
       "full": "玺の甜莓雾.bdi_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の少女与珍珠匣.bds",
+      "thumb": "玺の少女与珍珠匣.bds_py_26_light_thumb.png",
+      "full": "玺の少女与珍珠匣.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の凛冬将至彩底.bds",
+      "thumb": "玺の凛冬将至彩底.bds_py_26_light_thumb.png",
+      "full": "玺の凛冬将至彩底.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の牙牙天使彩底.bds",
+      "thumb": "玺の牙牙天使彩底.bds_py_26_light_thumb.png",
+      "full": "玺の牙牙天使彩底.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の禾禾牧场.bds",
+      "thumb": "玺の禾禾牧场.bds_py_26_light_thumb.png",
+      "full": "玺の禾禾牧场.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の甜莓雾彩底.bds",
+      "thumb": "玺の甜莓雾彩底.bds_py_26_light_thumb.png",
+      "full": "玺の甜莓雾彩底.bds_py_26_light.png"
+    },
+    {
+      "name": "乐妍贴纸底包1",
+      "file": "玺の樱蓝番.bds",
+      "thumb": "玺の樱蓝番.bds_py_26_light_thumb.png",
+      "full": "玺の樱蓝番.bds_py_26_light.png"
     }
   ]
 }
